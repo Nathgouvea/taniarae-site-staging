@@ -9,7 +9,7 @@
   },
   "production": {
     "environment": "production",
-    "siteUrl": "https://[DOMAIN]/",
+    "siteUrl": "https://taniarae.com/",
     "formId": "myejkdnk",
     "formSubject": "New message from your website",
     "noindex": false

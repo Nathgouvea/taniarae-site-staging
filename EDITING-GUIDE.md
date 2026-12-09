@@ -14,7 +14,7 @@ in plain words. This guide shows you how, and what to ask.
    minute or two to appear.
 3. **Happy? Publish.** On GitHub, open the `taniarae-site` repository, click
    **Actions**, then **Publish to production**, then **Run workflow**. A
-   minute or two later your real site (https://[DOMAIN]/) is updated.
+   minute or two later your real site (https://taniarae.com/) is updated.
    You can also ask your bot: "Run Publish to production".
 
 If something looks wrong on staging, just tell the bot what to fix, and check again.
@@ -89,7 +89,7 @@ Ask your bot to replace these when you have the answers:
 > 1:1 coaching on communication, conflict & attachment patterns.
 > Online worldwide · in person in Porto 🇵🇹
 > Free 20 min call ↓
-> [DOMAIN]
+> taniarae.com
 
 ## Checking your contact form
 

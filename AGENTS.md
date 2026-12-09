@@ -144,7 +144,7 @@ Fonts: `--font-body` (Figtree), `--font-serif` (Instrument Serif),
 
 - Staging: `https://nathgouvea.github.io/taniarae-site-staging/`
   (noindex, `robots.txt` blocks all, "Staging preview" ribbon, `[STAGING]` email subject).
-- Production: `https://[DOMAIN]/`.
+- Production: `https://taniarae.com/`.
 
 Flow: **change staging › push › review the staging URL › run "Publish to production"**
 (GitHub › `taniarae-site` › Actions › Publish to production › Run workflow).
