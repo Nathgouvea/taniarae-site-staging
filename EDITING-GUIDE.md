@@ -1,6 +1,6 @@
 # Editing your website: a guide for Tania
 
-Your website is a handful of simple files. You change it by asking your AI bot
+Your website is a handful of simple files. Give your bot the file `BOT-HANDBOOK.md` (in this repository) so it knows the whole story. You change it by asking your AI bot
 in plain words. This guide shows you how, and what to ask.
 
 ## How a change goes live (always these three steps)

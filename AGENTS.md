@@ -1,5 +1,7 @@
 # AGENTS.md: rules for any AI bot editing Tania Rae's website
 
+> Start with `BOT-HANDBOOK.md`: how changes go from staging to production, Tania's tone of voice and the design system. This file holds the detailed technical rules.
+
 You are editing a small static website: plain HTML, CSS and a little vanilla
 JavaScript. **No build step, no framework, no npm.** What is in this repo is
 exactly what visitors get. Keep it that way.
