@@ -3,14 +3,14 @@
   "staging": {
     "environment": "staging",
     "siteUrl": "https://nathgouvea.github.io/taniarae-site-staging/",
-    "formId": "mzerebvd",
+    "formId": "mqpbedyk",
     "formSubject": "[STAGING] New message from your website",
     "noindex": true
   },
   "production": {
     "environment": "production",
     "siteUrl": "https://[DOMAIN]/",
-    "formId": "xoedeqld",
+    "formId": "myejkdnk",
     "formSubject": "New message from your website",
     "noindex": false
   },
